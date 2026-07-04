@@ -1,0 +1,6 @@
+{
+  "name": "GridGuard AI",
+  "description": "Intelligent LT Line Fault Detection & Automatic Isolation System SCADA Dashboard",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

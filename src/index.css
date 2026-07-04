@@ -1,0 +1,72 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, -apple-system, sans-serif;
+  --font-display: 'Space Grotesk', sans-serif;
+  --font-mono: 'JetBrains Mono', monospace;
+  
+  --color-scada-bg: #080c14;
+  --color-scada-sidebar: #0a0f1d;
+  --color-scada-blue: #0b3d91;
+  --color-scada-indigo: #5a8dff;
+  --color-scada-green: #10b981;
+  --color-scada-orange: #f59e0b;
+  --color-scada-red: #ef4444;
+}
+
+/* Custom styling for SCADA-like grid lines and industrial glows */
+@layer utilities {
+  .glow-green {
+    box-shadow: 0 0 15px rgba(16, 185, 129, 0.35);
+  }
+  .glow-red {
+    box-shadow: 0 0 15px rgba(239, 68, 68, 0.5);
+  }
+  .glow-orange {
+    box-shadow: 0 0 15px rgba(245, 158, 11, 0.4);
+  }
+  .glow-blue {
+    box-shadow: 0 0 20px rgba(11, 61, 145, 0.5);
+  }
+  .glow-text-green {
+    text-shadow: 0 0 8px rgba(16, 185, 129, 0.6);
+  }
+  .glow-text-red {
+    text-shadow: 0 0 8px rgba(239, 68, 68, 0.7);
+  }
+  .glow-text-orange {
+    text-shadow: 0 0 8px rgba(245, 158, 11, 0.6);
+  }
+}
+
+/* Smooth custom scrollbars for SCADA console feel */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.8);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(30, 41, 59, 1);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(51, 65, 85, 1);
+}
+
+/* CRT monitor or grid line scans if desired */
+.grid-scan {
+  background-size: 40px 40px;
+  background-image: linear-gradient(to right, rgba(255,255,255,0.02) 1px, transparent 1px),
+                    linear-gradient(to bottom, rgba(255,255,255,0.02) 1px, transparent 1px);
+}
+
+body {
+  background-color: #080c14;
+  color: #e2e8f0; /* slate-200 */
+}
